@@ -1,0 +1,278 @@
+{
+ "url": "http://127.0.0.1:5300/index.html",
+ "views": {
+  "mobile": {
+   "width": 320,
+   "height": 844,
+   "navH": 60,
+   "scrollHeight": 8826,
+   "screens": 10.46,
+   "sections": [
+    {
+     "n": 1,
+     "tag": "section",
+     "id": "top",
+     "cls": "hero is-still is-entered",
+     "top": 0,
+     "h": 1054,
+     "hScreens": 1.25,
+     "offGrid": 210,
+     "tiles": [
+      {
+       "file": "mobile-sec-01-a.jpg",
+       "scrollY": 0
+      },
+      {
+       "file": "mobile-sec-01-b.jpg",
+       "scrollY": 210
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tag": "section",
+     "id": "work",
+     "cls": "work",
+     "top": 1054,
+     "h": 1492,
+     "hScreens": 1.77,
+     "offGrid": 648,
+     "tiles": [
+      {
+       "file": "mobile-sec-02-a.jpg",
+       "scrollY": 1054
+      },
+      {
+       "file": "mobile-sec-02-b.jpg",
+       "scrollY": 1702
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tag": "section",
+     "id": "clients",
+     "cls": "clients",
+     "top": 2546,
+     "h": 1860,
+     "hScreens": 2.2,
+     "offGrid": 172,
+     "tiles": [
+      {
+       "file": "mobile-sec-03-a.jpg",
+       "scrollY": 2546
+      },
+      {
+       "file": "mobile-sec-03-b.jpg",
+       "scrollY": 3390
+      },
+      {
+       "file": "mobile-sec-03-c.jpg",
+       "scrollY": 3562
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tag": "section",
+     "id": "approach",
+     "cls": "statement mo-wh",
+     "top": 4406,
+     "h": 492,
+     "hScreens": 0.58,
+     "offGrid": 492,
+     "tiles": [
+      {
+       "file": "mobile-sec-04-a.jpg",
+       "scrollY": 4406
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "tag": "section",
+     "id": "experience",
+     "cls": "exp band-alt",
+     "top": 4898,
+     "h": 1671,
+     "hScreens": 1.98,
+     "offGrid": 827,
+     "tiles": [
+      {
+       "file": "mobile-sec-05-a.jpg",
+       "scrollY": 4898
+      },
+      {
+       "file": "mobile-sec-05-b.jpg",
+       "scrollY": 5725
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "tag": "section",
+     "id": "toolbox",
+     "cls": "toolbox",
+     "top": 6570,
+     "h": 916,
+     "hScreens": 1.09,
+     "offGrid": 72,
+     "tiles": [
+      {
+       "file": "mobile-sec-06-a.jpg",
+       "scrollY": 6570
+      },
+      {
+       "file": "mobile-sec-06-b.jpg",
+       "scrollY": 6642
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "tag": "footer",
+     "id": "contact",
+     "cls": "foot closing",
+     "top": 7485,
+     "h": 1340,
+     "hScreens": 1.59,
+     "offGrid": 496,
+     "tiles": [
+      {
+       "file": "mobile-sec-07-a.jpg",
+       "scrollY": 7485
+      },
+      {
+       "file": "mobile-sec-07-b.jpg",
+       "scrollY": 7981
+      }
+     ]
+    }
+   ],
+   "consoleErrors": []
+  },
+  "desktop": {
+   "width": 1440,
+   "height": 900,
+   "navH": 68,
+   "scrollHeight": 6300,
+   "screens": 7,
+   "sections": [
+    {
+     "n": 1,
+     "tag": "section",
+     "id": "top",
+     "cls": "hero is-still is-entered",
+     "top": 0,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-01-a.jpg",
+       "scrollY": 0
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tag": "section",
+     "id": "work",
+     "cls": "work",
+     "top": 900,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-02-a.jpg",
+       "scrollY": 900
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tag": "section",
+     "id": "clients",
+     "cls": "clients",
+     "top": 1800,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-03-a.jpg",
+       "scrollY": 1800
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tag": "section",
+     "id": "approach",
+     "cls": "statement mo-wh",
+     "top": 2700,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-04-a.jpg",
+       "scrollY": 2700
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "tag": "section",
+     "id": "experience",
+     "cls": "exp band-alt",
+     "top": 3600,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-05-a.jpg",
+       "scrollY": 3600
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "tag": "section",
+     "id": "toolbox",
+     "cls": "toolbox",
+     "top": 4500,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-06-a.jpg",
+       "scrollY": 4500
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "tag": "footer",
+     "id": "contact",
+     "cls": "foot closing",
+     "top": 5400,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-07-a.jpg",
+       "scrollY": 5400
+      }
+     ]
+    }
+   ],
+   "consoleErrors": []
+  }
+ },
+ "at": "2026-11-27T14:42:48.219Z"
+}

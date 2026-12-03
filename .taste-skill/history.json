@@ -1,0 +1,21 @@
+{
+ "palettes": [],
+ "types": [],
+ "dealt": [
+  "hanken",
+  "schibsted",
+  "source-serif"
+ ],
+ "moments": [
+  {
+   "id": "pinned-chapters",
+   "at": "2026-11-26T09:35:59.992Z",
+   "seed": "c2d99ad3"
+  },
+  {
+   "id": "word-highlight",
+   "at": "2026-11-27T14:19:33.588Z",
+   "seed": "e340de32"
+  }
+ ]
+}

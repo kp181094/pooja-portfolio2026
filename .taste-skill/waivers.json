@@ -1,0 +1,3 @@
+[
+  {"check": "button-styles", "target": "(the page)", "reason": "The white buttons are keycaps in the interactive toolkit keyboard (press one to read how Pooja uses that tool); they are a demo widget, not calls to action. The page's actions all use the one blue pushable button."}
+]

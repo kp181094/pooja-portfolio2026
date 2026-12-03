@@ -1,0 +1,727 @@
+{
+ "start": "2026-11-27T14:13:14.681Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 0,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-11-27T14:15:09.455Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 24,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T14:15:13.248Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 24,
+   "round": 1,
+   "reused": true,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T14:17:20.502Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 23,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T14:18:28.775Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 23,
+   "round": 2,
+   "reused": true,
+   "stopHookActive": false,
+   "decision": "block",
+   "reason": "nothing changed since round 2 of 3, and 23 FAILs remain. Finishing again without a fix is blocked 1 more time, then counted as a round:"
+  },
+  {
+   "at": "2026-11-27T14:22:30.024Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 10,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T14:25:00.508Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": true
+  },
+  {
+   "at": "2026-11-27T14:29:16.718Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T14:34:56.832Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-27T14:47:53.595Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "url": null,
+  "root": null,
+  "kind": "service",
+  "category": "React developer for hire",
+  "primary": "Send message",
+  "rounds": 3,
+  "start": "2026-11-27T14:13:14.681Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "a6390c1e1df27cfd:3edd0b09",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "a6390c1e1df27cfd",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "no-visual",
+    "where": "section#experience \"Work history and training\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#experience \"Work history and training\""
+    ]
+   },
+   {
+    "check": "copy-headings",
+    "where": "section#clients > div.wrap > div.section-head > h2 \"Banking and fintech projects\"",
+    "msg": "\"Banking and fintech projects\" names no product, part, place or section (3 headings like it; at most one brand line per page) (and 2 more like it: \"Certifications held\", \"Degrees and diplomas\")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "section#clients > div.wrap > div.section-head > h2 \"Banking and fintech projects\""
+    ]
+   },
+   {
+    "check": "photo-upscale",
+    "where": "figure.portrait > div.portrait-frame > picture > img \"img: Pooja Kamble, portrait in a pale bl\"",
+    "msg": "pooja-440.webp: 400x499 shown at 608x608, blown up 1.52x",
+    "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "photo-upscale"
+    ],
+    "wheres": [
+     "figure.portrait > div.portrait-frame > picture > img \"img: Pooja Kamble, portrait in a pale bl\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "footer#contact \"Hiring a React developer? I'm interested\"",
+    "msg": "the section's content does not fit it: its lowest content ends 882px below its top, past 828px (the section less 72px of bottom padding) (SR-2)",
+    "fix": "fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "footer#contact \"Hiring a React developer? I'm interested\""
+    ]
+   },
+   {
+    "check": "one-heading",
+    "where": "section#experience > div.wrap > div.section-head > h2 \"Work history and training\"",
+    "msg": "headings of two sections show whole on one screen at 7 of 109 scroll positions (6.4%; at scroll 2850, 2900, 2950, 3000px), here with \"I\": at most 3% on a desktop (SR-5)",
+    "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-heading"
+    ],
+    "wheres": [
+     "section#experience > div.wrap > div.section-head > h2 \"Work history and training\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.feature-text > div.cta-row > a.push.small > span.push-front \"Read the code on GitHub\"",
+    "msg": "2 text blocks start on a left line at x 124, 24px from the container's left: text starts on the container's left, or on one split line (x 627, 732, 837) (also \"See what I've built\") (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.feature-text > div.cta-row > a.push.small > span.push-front \"Read the code on GitHub\""
+    ]
+   },
+   {
+    "check": "button-styles",
+    "where": "(the page)",
+    "msg": "3 button styles on the page: soft, fill #0e141b, outline #ffffff x1 (\"Menu\"); soft, fill gradient x3 (\"See what I've built\"); soft, fill #ffffff, outline #bfc7cf x17 (\"React\")",
+    "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "button-styles"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#clients section.clients \"Banking and fintech projects The\"",
+    "msg": "framed, 128px of #work section.work \"Projects I've built Personal pro\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#clients section.clients \"Banking and fintech projects The\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#work section.work \"Projects I've built Personal pro\"",
+    "msg": "framed, 77px of #clients section.clients \"Banking and fintech projects The\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#work section.work \"Projects I've built Personal pro\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#experience section.exp.band-alt \"Work history and training Apr 20\"",
+    "msg": "framed, 34px of #toolbox section.toolbox \"My front-end toolkit Press a key\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#experience section.exp.band-alt \"Work history and training Apr 20\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#toolbox section.toolbox \"My front-end toolkit Press a key\"",
+    "msg": "framed, 299px of the footer shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#toolbox section.toolbox \"My front-end toolkit Press a key\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "scroll-reveal",
+    "where": "section#approach > div.wrap > p.mo-wh__text \"I build front ends for banks, where a wr\"",
+    "msg": "starts \"color\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-w:nth-of-type(2) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#work \"Projects I've built\"",
+    "msg": "pictures, effects and mocks cover 24% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#clients \"Banking and fintech projects\"",
+    "msg": "pictures, effects and mocks cover 17% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "div#keys > button.key:nth-of-type(2) \"TypeScript\"",
+    "msg": "\"TypeScript\" does not start with a verb (book, buy, try, start, get, see...) (and 15 more like it: \"Redux Toolkit\", \"JavaScript\", \"Context API\", \"Tailwind\", ...)",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "20 different button labels on the page (at most 10)",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#work / section#clients",
+    "msg": "200px between these sections, -34% against the median 302px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "ul#nav-links > li:nth-of-type(5) > a \"Contact\"",
+    "msg": "\"Contact\" goes to #contact, in the footer",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-family",
+    "where": "header.top.nav",
+    "msg": "the nav's links and actions use 2 type families (Mona Sans, Arial)",
+    "fix": "keep one nav on every screen: the same bar, fill, links and type",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "ul#nav-links > li:nth-of-type(1) > a \"Work\"",
+    "msg": "\"Work\" opens a section headed \"Projects I've built\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "ul#nav-links > li:nth-of-type(2) > a \"Clients\"",
+    "msg": "\"Clients\" opens a section headed \"Banking and fintech projects\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "ul#nav-links > li:nth-of-type(3) > a \"Experience\"",
+    "msg": "\"Experience\" opens a section headed \"Work history and training\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "ul#nav-links > li:nth-of-type(4) > a \"Toolbox\"",
+    "msg": "\"Toolbox\" opens a section headed \"My front-end toolkit\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "ul#nav-links > li:nth-of-type(5) > a \"Contact\"",
+    "msg": "\"Contact\" opens a section headed \"Hiring a React developer?\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-current",
+    "where": "header.top.nav",
+    "msg": "the nav stays on screen with 5 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "section#toolbox \"My front-end toolkit\"",
+    "msg": "47% of the section is empty: 96px above its first content, 176px under its last (div.keyboard), 12% beside content that covers under half the container, in its 756px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "section#toolbox \"My front-end toolkit Press a key to see \"",
+    "msg": "the content fills 48.5% of the section's height (437 of 900px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "header.top.nav > div.wrap.top-bar > a.mark \"pk\"",
+    "msg": "a 38x38px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#clients \"Banking and fintech projects\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#experience \"Work history and training\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#top / section#work",
+    "msg": "uneven space at the edge of a band: 42px outside its edge, 71px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "stranded-action",
+    "where": "div#keys > button.key:nth-of-type(4) \"JavaScript\"",
+    "msg": "stands 296px down from the nearest text of its block (\"Press a key to see how I use e\") (and 13 more like it: \"Context API\", \"Tailwind\", \"HTML & CSS\", \"Jest\", ...)",
+    "fix": "put the button under or beside the text it belongs to",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "orphan",
+    "where": "li:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(1) \"Built a library of reusable React compon\"",
+    "msg": "its last line holds only \"20%.\"",
+    "fix": "rebalance the text (text-wrap: pretty, or a shorter line) so the last line holds more than one short word",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "fold-cut",
+    "where": "div.wrap > div.hero-grid.hero-text > div.hero-copy > p.lede \"Five years building banking and fintech \"",
+    "msg": "a line of the hero text is sliced by the bottom of the first screen",
+    "fix": "size the hero so the heading ends above the fold, or starts below it",
+    "widths": [
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-eyebrows",
+    "msg": "5 eyebrow or kicker labels",
+    "fix": "one or two a page; a heading that names the thing needs no label over it (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "(the copy)",
+    "exact": false
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 103,
+   "layout": 13
+  }
+ },
+ "open": [
+  {
+   "check": "no-visual",
+   "where": "section#experience \"Work history and training\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#experience \"Work history and training\""
+   ]
+  },
+  {
+   "check": "copy-headings",
+   "where": "section#clients > div.wrap > div.section-head > h2 \"Banking and fintech projects\"",
+   "msg": "\"Banking and fintech projects\" names no product, part, place or section (3 headings like it; at most one brand line per page) (and 2 more like it: \"Certifications held\", \"Degrees and diplomas\")",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "section#clients > div.wrap > div.section-head > h2 \"Banking and fintech projects\""
+   ]
+  },
+  {
+   "check": "photo-upscale",
+   "where": "figure.portrait > div.portrait-frame > picture > img \"img: Pooja Kamble, portrait in a pale bl\"",
+   "msg": "pooja-440.webp: 400x499 shown at 608x608, blown up 1.52x",
+   "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "photo-upscale"
+   ],
+   "wheres": [
+    "figure.portrait > div.portrait-frame > picture > img \"img: Pooja Kamble, portrait in a pale bl\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "footer#contact \"Hiring a React developer? I'm interested\"",
+   "msg": "the section's content does not fit it: its lowest content ends 882px below its top, past 828px (the section less 72px of bottom padding) (SR-2)",
+   "fix": "fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "footer#contact \"Hiring a React developer? I'm interested\""
+   ]
+  },
+  {
+   "check": "one-heading",
+   "where": "section#experience > div.wrap > div.section-head > h2 \"Work history and training\"",
+   "msg": "headings of two sections show whole on one screen at 7 of 109 scroll positions (6.4%; at scroll 2850, 2900, 2950, 3000px), here with \"I\": at most 3% on a desktop (SR-5)",
+   "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-heading"
+   ],
+   "wheres": [
+    "section#experience > div.wrap > div.section-head > h2 \"Work history and training\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.feature-text > div.cta-row > a.push.small > span.push-front \"Read the code on GitHub\"",
+   "msg": "2 text blocks start on a left line at x 124, 24px from the container's left: text starts on the container's left, or on one split line (x 627, 732, 837) (also \"See what I've built\") (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.feature-text > div.cta-row > a.push.small > span.push-front \"Read the code on GitHub\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#clients section.clients \"Banking and fintech projects The\"",
+   "msg": "framed, 128px of #work section.work \"Projects I've built Personal pro\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#clients section.clients \"Banking and fintech projects The\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#work section.work \"Projects I've built Personal pro\"",
+   "msg": "framed, 77px of #clients section.clients \"Banking and fintech projects The\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#work section.work \"Projects I've built Personal pro\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#experience section.exp.band-alt \"Work history and training Apr 20\"",
+   "msg": "framed, 34px of #toolbox section.toolbox \"My front-end toolkit Press a key\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#experience section.exp.band-alt \"Work history and training Apr 20\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#toolbox section.toolbox \"My front-end toolkit Press a key\"",
+   "msg": "framed, 299px of the footer shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#toolbox section.toolbox \"My front-end toolkit Press a key\""
+   ]
+  }
+ ],
+ "waived": [
+  {
+   "check": "button-styles",
+   "where": "(the page)",
+   "msg": "3 button styles on the page: soft, fill #0e141b, outline #ffffff x1 (\"Menu\"); soft, fill gradient x3 (\"See what I've built\"); soft, fill #ffffff, outline #bfc7cf x17 (\"React\")",
+   "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "button-styles"
+   ],
+   "wheres": [
+    "(the page)"
+   ],
+   "reason": "The white buttons are keycaps in the interactive toolkit keyboard (press one to read how Pooja uses that tool); they are a demo widget, not calls to action. The page's actions all use the one blue pushable button."
+  }
+ ],
+ "warnCount": 24,
+ "at": "2026-11-27T14:22:30.025Z",
+ "session": "892f3c44-d904-4552-a121-f62db13a2ec3",
+ "openTold": true
+}
